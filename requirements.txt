@@ -1,0 +1,14 @@
+# Python 3.10 - 3.12 (tested on Python 3.10, Windows 11).
+# Exact versions that were tested together are in requirements-lock.txt.
+
+mediapipe>=0.10.14          # hand tracking (tested 1.2.3; the classic 0.10.x API also works)
+opencv-contrib-python>=4.8  # webcam + windows (comes with mediapipe; don't also install opencv-python)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3           # Random Forest + metrics
+tensorflow>=2.16            # LSTM (Keras 3)
+keras>=3.0
+matplotlib>=3.7             # report plots
+joblib>=1.3
+pyttsx3>=2.90               # offline text-to-speech
+pytest>=8                   # only needed to run the tests
